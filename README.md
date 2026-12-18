@@ -2,9 +2,9 @@
 
 Un même cahier des charges codé trois fois par des agents IA, puis mesuré : temps de dev, coût de dev, compilation et performances.
 
-- **Rust pur** : hyper 1.x, sans framework
-- **Axum** 0.8
-- **[Laravel Rust](https://laravel.com/rust)** 0.4 (bêta)
+- **Rust pur** : [hyper](https://github.com/hyperium/hyper) 1.x, sans framework
+- **Axum** : [tokio-rs/axum](https://github.com/tokio-rs/axum) 0.8
+- **Laravel Rust** : [laravel/rust-framework](https://github.com/laravel/rust-framework) 0.4 (bêta)
 
 Rapport visuel sur 2 pages : [report/benchmark-rust-axum-laravel.pdf](report/benchmark-rust-axum-laravel.pdf)
 
@@ -67,3 +67,7 @@ Le bench 1 fonctionne de la même façon depuis `bench1-todo-api` (ports 8000 à
 - Un seul agent par techno et par bench : la variance entre deux runs d'un même agent n'est pas mesurée.
 - Les serveurs et le générateur de charge tournent sur la même machine. Le bruit de mesure est d'environ 5 %.
 - Le code des trois projets est celui produit par les agents, corrigé seulement pour aligner la configuration SQLite (WAL, `synchronous=NORMAL`, 10 connexions).
+
+## Licence
+
+[MIT](LICENSE). Les squelettes générés par l'installeur Laravel Rust gardent leur propre `LICENSE.md`.
