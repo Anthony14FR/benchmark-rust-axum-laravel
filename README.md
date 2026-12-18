@@ -2,7 +2,7 @@
 
 Un même cahier des charges codé trois fois par des agents IA, puis mesuré : temps de dev, coût de dev, compilation et performances.
 
-- **Rust pur** : [hyper](https://github.com/hyperium/hyper) 1.x, sans framework
+- **Rust pur** : [rust-lang/rust](https://github.com/rust-lang/rust) 1.99, sans framework web (seulement la bibliothèque HTTP [hyper](https://github.com/hyperium/hyper), car la bibliothèque standard n'a pas de serveur HTTP)
 - **Axum** : [tokio-rs/axum](https://github.com/tokio-rs/axum) 0.8
 - **Laravel Rust** : [laravel/rust-framework](https://github.com/laravel/rust-framework) 0.4 (bêta)
 
