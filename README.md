@@ -2,11 +2,11 @@
 
 Un même cahier des charges codé trois fois par des agents IA, puis mesuré : temps de dev, coût de dev, compilation et performances.
 
+**[Lire le rapport PDF (2 pages)](report/benchmark-rust-axum-laravel.pdf)**
+
 - **Rust pur** : [rust-lang/rust](https://github.com/rust-lang/rust) 1.99, sans framework web (seulement la bibliothèque HTTP [hyper](https://github.com/hyperium/hyper), car la bibliothèque standard n'a pas de serveur HTTP)
 - **Axum** : [tokio-rs/axum](https://github.com/tokio-rs/axum) 0.8
 - **Laravel Rust** : [laravel/rust-framework](https://github.com/laravel/rust-framework) 0.4 (bêta)
-
-Rapport visuel sur 2 pages : [report/benchmark-rust-axum-laravel.pdf](report/benchmark-rust-axum-laravel.pdf)
 
 ## Méthode
 
@@ -28,6 +28,8 @@ Machine : Windows 10, 16 threads, Rust 1.99.1, Node 24, SQLite.
 | Contenu | CRUD sur SQLite, calcul CPU, JSON | Auth cookie et token, rate limit, articles, commentaires, tags, pagination, tâche en file d'attente, pages HTML |
 
 ## Résultats du bench 2
+
+Version visuelle : [rapport PDF](report/benchmark-rust-axum-laravel.pdf).
 
 | | Rust pur | Axum | Laravel Rust |
 |---|---:|---:|---:|
