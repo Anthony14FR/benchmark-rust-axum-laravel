@@ -1,0 +1,12 @@
+[package]
+name = "axum-app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+axum = "0.8.9"
+mimalloc = "0.1.52"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "sqlite"] }
+tokio = { version = "1.54.2", features = ["full"] }

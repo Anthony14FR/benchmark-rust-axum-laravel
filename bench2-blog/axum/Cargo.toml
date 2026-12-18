@@ -1,0 +1,16 @@
+[package]
+name = "axum-app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+argon2 = "0.6.0"
+axum = "0.8.9"
+axum-extra = { version = "0.12.6", features = ["cookie"] }
+mimalloc = "0.1.52"
+minijinja = { version = "3.1.0", features = ["serde", "speedups"] }
+rand = "0.10.5"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sqlx = { version = "0.9.1", features = ["runtime-tokio", "sqlite"] }
+tokio = { version = "1.54.2", features = ["full"] }

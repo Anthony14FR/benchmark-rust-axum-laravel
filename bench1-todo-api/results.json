@@ -1,0 +1,300 @@
+{
+  "rust-pur": {
+    "compile": {
+      "cold_debug_s": 27.48,
+      "cold_release_s": 40.27,
+      "incr_debug_s": 2.49,
+      "incr_release_s": 4.65,
+      "binary_mb": 3.85
+    },
+    "runtime": {
+      "idle_rss_mb": 7.5,
+      "scenarios": {
+        "hello": {
+          "rps": 131996,
+          "avg_ms": 0.482,
+          "p99_ms": 1.07,
+          "success": 1,
+          "codes": {
+            "200": 1321759
+          },
+          "runs": [
+            131996,
+            139149,
+            130780
+          ]
+        },
+        "json": {
+          "rps": 103528,
+          "avg_ms": 0.615,
+          "p99_ms": 1.298,
+          "success": 1,
+          "codes": {
+            "200": 1036878
+          },
+          "runs": [
+            104272,
+            102185,
+            103528
+          ]
+        },
+        "compute_n25": {
+          "rps": 32340,
+          "avg_ms": 1.975,
+          "p99_ms": 4.186,
+          "success": 1,
+          "codes": {
+            "200": 323646
+          },
+          "runs": [
+            28471,
+            32340,
+            33782
+          ]
+        },
+        "todos_list": {
+          "rps": 12150,
+          "avg_ms": 5.262,
+          "p99_ms": 6.229,
+          "success": 1,
+          "codes": {
+            "200": 121597
+          },
+          "runs": [
+            12205,
+            12069,
+            12150
+          ]
+        },
+        "todos_show": {
+          "rps": 85813,
+          "avg_ms": 0.742,
+          "p99_ms": 1.199,
+          "success": 1,
+          "codes": {
+            "200": 858779
+          },
+          "runs": [
+            85813,
+            78608,
+            85934
+          ]
+        },
+        "todos_create": {
+          "rps": 5178,
+          "avg_ms": 12.162,
+          "p99_ms": 12.865,
+          "success": 1,
+          "codes": {
+            "201": 51765,
+            "500": 2
+          },
+          "runs": [
+            5240,
+            5178,
+            5109
+          ]
+        }
+      },
+      "loaded_rss_mb": 28.9
+    }
+  },
+  "axum": {
+    "compile": {
+      "cold_debug_s": 30.91,
+      "cold_release_s": 41.26,
+      "incr_debug_s": 2.31,
+      "incr_release_s": 4.69,
+      "binary_mb": 4.12
+    },
+    "runtime": {
+      "idle_rss_mb": 7.7,
+      "scenarios": {
+        "hello": {
+          "rps": 127464,
+          "avg_ms": 0.499,
+          "p99_ms": 1.097,
+          "success": 1,
+          "codes": {
+            "200": 1276442
+          },
+          "runs": [
+            127113,
+            127464,
+            127623
+          ]
+        },
+        "json": {
+          "rps": 87004,
+          "avg_ms": 0.732,
+          "p99_ms": 1.576,
+          "success": 1,
+          "codes": {
+            "200": 870483
+          },
+          "runs": [
+            80302,
+            90272,
+            87004
+          ]
+        },
+        "compute_n25": {
+          "rps": 26890,
+          "avg_ms": 2.375,
+          "p99_ms": 12.528,
+          "success": 1,
+          "codes": {
+            "200": 269076
+          },
+          "runs": [
+            26890,
+            25396,
+            28680
+          ]
+        },
+        "todos_list": {
+          "rps": 11589,
+          "avg_ms": 5.516,
+          "p99_ms": 6.759,
+          "success": 1,
+          "codes": {
+            "200": 116015
+          },
+          "runs": [
+            11588,
+            11589,
+            11715
+          ]
+        },
+        "todos_show": {
+          "rps": 75675,
+          "avg_ms": 0.841,
+          "p99_ms": 1.403,
+          "success": 1,
+          "codes": {
+            "200": 757877
+          },
+          "runs": [
+            76229,
+            75675,
+            74994
+          ]
+        },
+        "todos_create": {
+          "rps": 5086,
+          "avg_ms": 12.47,
+          "p99_ms": 15.515,
+          "success": 1,
+          "codes": {
+            "201": 50893
+          },
+          "runs": [
+            5108,
+            5086,
+            4982
+          ]
+        }
+      },
+      "loaded_rss_mb": 35.4
+    }
+  },
+  "laravel-rust": {
+    "compile": {
+      "cold_debug_s": 84.33,
+      "cold_release_s": 198.74,
+      "incr_debug_s": 5.34,
+      "incr_release_s": 4.26,
+      "binary_mb": 44.65
+    },
+    "runtime": {
+      "idle_rss_mb": 16.1,
+      "scenarios": {
+        "hello": {
+          "rps": 35468,
+          "avg_ms": 1.799,
+          "p99_ms": 3.416,
+          "success": 1,
+          "codes": {
+            "200": 354793
+          },
+          "runs": [
+            35624,
+            34061,
+            35468
+          ]
+        },
+        "json": {
+          "rps": 34397,
+          "avg_ms": 1.855,
+          "p99_ms": 3.608,
+          "success": 1,
+          "codes": {
+            "200": 344031
+          },
+          "runs": [
+            33660,
+            34400,
+            34397
+          ]
+        },
+        "compute_n25": {
+          "rps": 24340,
+          "avg_ms": 2.624,
+          "p99_ms": 5.382,
+          "success": 1,
+          "codes": {
+            "200": 243421
+          },
+          "runs": [
+            24081,
+            24340,
+            25281
+          ]
+        },
+        "todos_list": {
+          "rps": 28412,
+          "avg_ms": 2.247,
+          "p99_ms": 2.981,
+          "success": 1,
+          "codes": {
+            "200": 284318
+          },
+          "runs": [
+            28428,
+            27757,
+            28412
+          ]
+        },
+        "todos_show": {
+          "rps": 28358,
+          "avg_ms": 2.251,
+          "p99_ms": 3.553,
+          "success": 1,
+          "codes": {
+            "200": 283743
+          },
+          "runs": [
+            28358,
+            28849,
+            27967
+          ]
+        },
+        "todos_create": {
+          "rps": 5166,
+          "avg_ms": 12.261,
+          "p99_ms": 25.625,
+          "success": 1,
+          "codes": {
+            "201": 51655
+          },
+          "runs": [
+            5042,
+            5208,
+            5166
+          ]
+        }
+      },
+      "loaded_rss_mb": 53.6
+    }
+  }
+}

@@ -1,0 +1,2 @@
+{ "setup": [],
+  "processes": [["target/release/axum-app.exe"]] }

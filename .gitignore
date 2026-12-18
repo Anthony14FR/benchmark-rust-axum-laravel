@@ -1,0 +1,13 @@
+target/
+node_modules/
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+.ids-*
+.urls-*
+report/benchmark.html

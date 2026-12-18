@@ -1,0 +1,4 @@
+{
+  "setup": [["target/release/laravel-rust.exe", "migrate", "-n"]],
+  "processes": [["target/release/laravel-rust.exe", "serve"], ["target/release/laravel-rust.exe", "queue:work"]]
+}

@@ -1,0 +1,2 @@
+{ "setup": [["target/release/rust-pur.exe", "migrate"]],
+  "processes": [["target/release/rust-pur.exe", "serve"]] }

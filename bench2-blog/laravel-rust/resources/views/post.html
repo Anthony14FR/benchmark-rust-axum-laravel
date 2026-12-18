@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>{{ post.title }}</title></head>
+<body>
+<article>
+    <h1>{{ post.title }}</h1>
+    <p>By {{ post.user.name }}</p>
+    <div>{{ post.body }}</div>
+</article>
+<section>
+    <h2>Comments</h2>
+    {% for comment in comments %}
+        <div><strong>{{ comment.user.name }}</strong>: {{ comment.body }}</div>
+    {% endfor %}
+</section>
+</body>
+</html>
